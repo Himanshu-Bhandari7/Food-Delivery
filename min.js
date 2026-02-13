@@ -130,8 +130,8 @@ const addToCart = (product) => {
 
 }
 
-const initApp = () => {
-  fetch('Product.json').then
+const initApp = () => {   //1
+  fetch('product.json').then
     (response => response.json()).then
     (data => {
       productList = data;

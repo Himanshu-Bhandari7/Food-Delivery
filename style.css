@@ -212,7 +212,7 @@ img {
 
 /* section styling........................................................................................... */
 .hero-section {
-    min-height: calc(100vh-14vh);
+    min-height: calc(100vh - 14vh);
 }
 
 .content,
