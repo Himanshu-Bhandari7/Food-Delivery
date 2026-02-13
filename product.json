@@ -1,0 +1,50 @@
+[
+    {
+        "id":1,
+        "name":"Double Beef Burger",
+        "price":"$9.67",
+        "image":"img/burger.png"
+    },
+    {
+        "id":2,
+        "name":"Vaggie Pizza",
+        "price":"$10.67"    ,
+        "image":"img/pizza.png"
+    },
+    {
+        "id":3  ,
+        "name":"Fride Chikken",
+        "price":"$13.45",
+        "image":"img/fried-chicken.png"
+    },
+    {
+        "id":4,
+        "name":"Chiken Roll",
+        "price":"$7",
+        "image":"img/chicken-roll.png"
+    },
+    {
+        "id":5,
+        "name":"Sub Sandwich",
+        "price":"$6.99",
+        "image":"img/sandwich.png"
+    },
+    {
+        "id":6,
+        "name":"Chiken Lasagna ",
+        "price":"$16.45",
+        "image":"img/lasagna.png"
+    },
+    {
+        "id":7,
+        "name":"Ittalian Spaghetti",
+        "price":"$7.67",
+        "image":"img/spaghetti.png"
+    },
+    {
+        "id":8,
+        "name":"Spring Roll",
+        "price":"$9",
+        "image":"img/spring-roll.png"
+    }
+]
